@@ -24,7 +24,7 @@ $flash = get_flash();
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title><?= e($pageTitle) ?></title>
   <meta name="description" content="Blood Link / Blood Connect — Smart Blood Bank Management System connecting verified blood donors, hospitals, and emergency receivers.">
-  <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css">
+  <link rel="stylesheet" href="<?= e(BASE_URL) ?>/assets/css/style.css?v=<?= (int)(@filemtime(__DIR__ . '/../assets/css/style.css') ?: 2) ?>">
   <script>
     window.BLOODLINK_CONFIG = {
       baseUrl: <?= json_encode(BASE_URL) ?>,

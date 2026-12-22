@@ -171,7 +171,7 @@
     </button>
   </div>
 
-  <script src="<?= e(BASE_URL) ?>/assets/js/main.js" defer></script>
-  <script src="<?= e(BASE_URL) ?>/assets/js/assistant.js" defer></script>
+  <script src="<?= e(BASE_URL) ?>/assets/js/main.js?v=<?= (int)(@filemtime(__DIR__ . '/../assets/js/main.js') ?: 2) ?>" defer></script>
+  <script src="<?= e(BASE_URL) ?>/assets/js/assistant.js?v=<?= (int)(@filemtime(__DIR__ . '/../assets/js/assistant.js') ?: 2) ?>" defer></script>
 </body>
 </html>
