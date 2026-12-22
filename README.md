@@ -1,6 +1,8 @@
 # Blood Link / Blood Connect — Smart Blood Bank Management System
 
-A full-stack **Blood Bank & Voluntary Donor Management System** built with **PHP (PDO)**, **MySQL**, **HTML/CSS**, and **Vanilla JavaScript**. Blood Link connects emergency patients, hospitals, and verified voluntary donors with real-time blood stock tracking, automatic 90-day medical cooldown management, an interactive eligibility checker, a database-connected smart chatbot, and privacy-first in-app messaging.
+**Live Website:** [https://bloodlink-rh.free.nf/](https://bloodlink-rh.free.nf/)
+
+A full-stack **Blood Bank & Voluntary Donor Management System** built with **PHP (PDO)**, **MySQL**, **HTML/CSS**, and **Vanilla JavaScript**. Blood Link connects emergency patients, hospitals, and verified voluntary donors with real-time blood stock tracking, automatic 90-day medical cooldown management, an interactive eligibility checker, a database-connected smart assistant, and privacy-first in-app messaging.
 
 ---
 
