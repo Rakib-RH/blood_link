@@ -1,7 +1,7 @@
 <?php
 /**
  * Blood Link / Blood Connect
- * AJAX Endpoint: In-App Private Messaging Handler (api/chat_handler.php)
+ * AJAX Endpoint: In-App Private Messaging Handler (api/message_handler.php)
  * Supports Donor <-> Receiver and User <-> Admin messaging with polling.
  */
 

@@ -2,7 +2,7 @@
 /**
  * Blood Link / Blood Connect
  * User Private In-App Messaging Inbox (Donor <-> Receiver & User <-> Admin)
- * Powered by AJAX polling via api/chat_handler.php
+ * Powered by AJAX polling via api/message_handler.php
  */
 
 declare(strict_types=1);

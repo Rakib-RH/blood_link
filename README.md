@@ -11,8 +11,8 @@ A full-stack **Blood Bank & Voluntary Donor Management System** built with **PHP
 - **Live Blood Bank Stock Inventory** — Displays up-to-date blood bag availability for all 8 blood groups, managed directly from the Admin Panel.
 - **Emergency & Normal Blood Requests** — Users can submit blood requests with urgency levels (`Emergency` / `Normal`), hospital details, and required dates; admins review, approve, and mark requests fulfilled.
 - **Donation Eligibility Checker** — Interactive `eligibility.php` tool to help prospective donors verify whether they meet medical criteria before donating.
-- **Smart Database-Connected Chatbot** — Built-in floating assistant (`api/chatbot.php`) that queries live MySQL donor availability, cooldown counts, and blood stock in real time.
-- **Privacy-First In-App Messaging** — Direct private messaging between donors, receivers, and administrators (`user/messages.php`, `admin/messages.php`, `api/chat_handler.php`) without exposing personal phone numbers unless opted in.
+- **Smart Database-Connected Assistant** — Built-in floating assistant (`api/assistant.php`) that queries live MySQL donor availability, cooldown counts, and blood stock in real time.
+- **Privacy-First In-App Messaging** — Direct private messaging between donors, receivers, and administrators (`user/messages.php`, `admin/messages.php`, `api/message_handler.php`) without exposing personal phone numbers unless opted in.
 - **Role-Based Dashboards**
   - **User / Donor Dashboard:** Profile management, donation history, cooldown countdown, request tracking, and inbox.
   - **Admin Dashboard:** Manage users & donor verification, approve/fulfill blood requests, update blood stock units, and respond to user messages.
@@ -42,13 +42,13 @@ blood_link/
 │   ├── manage_users.php       # User & donor verification management
 │   └── messages.php           # Admin inbox
 ├── api/
-│   ├── chat_handler.php       # AJAX private messaging endpoint
-│   ├── chatbot.php            # Live MySQL-backed smart chatbot endpoint
+│   ├── assistant.php          # Live MySQL-backed smart assistant endpoint
+│   ├── message_handler.php    # AJAX private messaging endpoint
 │   └── search_donors.php      # AJAX donor search & filter endpoint
 ├── assets/
 │   ├── css/style.css          # Application stylesheet
 │   └── js/
-│       ├── chatbot.js         # Floating chatbot UI logic
+│       ├── assistant.js       # Floating assistant UI logic
 │       └── main.js            # Core UI & AJAX interactions
 ├── config/
 │   └── db.php                 # PDO connection, CSRF, flash & cooldown helpers

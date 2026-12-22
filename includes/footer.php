@@ -172,6 +172,6 @@
   </div>
 
   <script src="<?= e(BASE_URL) ?>/assets/js/main.js" defer></script>
-  <script src="<?= e(BASE_URL) ?>/assets/js/chatbot.js" defer></script>
+  <script src="<?= e(BASE_URL) ?>/assets/js/assistant.js" defer></script>
 </body>
 </html>

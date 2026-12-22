@@ -2,7 +2,7 @@
 /**
  * Blood Link / Blood Connect
  * Admin Inbox — Reply to User Messages, Verification Requests & Reports
- * Powered by Real-Time AJAX polling (api/chat_handler.php)
+ * Powered by Real-Time AJAX polling (api/message_handler.php)
  */
 
 declare(strict_types=1);

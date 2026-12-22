@@ -379,7 +379,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const pollMessages = async (forceScroll = false) => {
       if (!partnerId) return;
       try {
-        const res = await fetch(`${cfg.baseUrl}/api/chat_handler.php?action=fetch&partner_id=${partnerId}`, {
+        const res = await fetch(`${cfg.baseUrl}/api/message_handler.php?action=fetch&partner_id=${partnerId}`, {
           headers: { 'Accept': 'application/json' }
         });
         if (!res.ok) return;
@@ -414,7 +414,7 @@ document.addEventListener('DOMContentLoaded', () => {
           payload.set('csrf_token', cfg.csrfToken);
           if (requestId > 0) payload.set('request_id', String(requestId));
 
-          const res = await fetch(`${cfg.baseUrl}/api/chat_handler.php`, {
+          const res = await fetch(`${cfg.baseUrl}/api/message_handler.php`, {
             method: 'POST',
             headers: {
               'Content-Type': 'application/x-www-form-urlencoded',

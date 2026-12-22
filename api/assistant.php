@@ -1,7 +1,7 @@
 <?php
 /**
  * Blood Link / Blood Connect
- * AJAX Endpoint: Rule-Based Smart Chatbot (api/chatbot.php)
+ * AJAX Endpoint: Rule-Based Smart Assistant (api/assistant.php)
  * Connects directly to MySQL to answer live blood group availability,
  * stock counts, emergency guidance, eligibility rules, and admin contact.
  */

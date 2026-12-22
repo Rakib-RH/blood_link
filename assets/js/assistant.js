@@ -1,6 +1,6 @@
 /**
  * Blood Link / Blood Connect
- * Floating Rule-Based Smart Chatbot Widget (Vanilla JS + AJAX -> api/chatbot.php)
+ * Floating Rule-Based Smart Assistant Widget (Vanilla JS + AJAX -> api/assistant.php)
  */
 
 'use strict';
@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
     messagesBox.scrollTop = messagesBox.scrollHeight;
 
     try {
-      const res = await fetch(`${cfg.baseUrl}/api/chatbot.php`, {
+      const res = await fetch(`${cfg.baseUrl}/api/assistant.php`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
