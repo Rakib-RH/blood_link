@@ -203,7 +203,7 @@ document.addEventListener('DOMContentLoaded', () => {
         resultsContainer.innerHTML = `
           <div class="empty-state" style="grid-column:1 / -1;">
             <h3>Unable to load donors</h3>
-            <p>Please check your XAMPP MySQL connection and try again.</p>
+            <p>Unable to reach the server right now. Please refresh and try again.</p>
           </div>
         `;
       }

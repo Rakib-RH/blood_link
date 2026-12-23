@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     } catch (err) {
       typingEl.remove();
-      appendMessage('Connection issue while reaching Blood Link server. Please ensure XAMPP Apache & MySQL are running.', 'bot');
+      appendMessage('Connection issue while reaching the Blood Link server. Please try again in a moment.', 'bot');
     }
   };
 

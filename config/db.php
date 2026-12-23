@@ -12,6 +12,8 @@
 
 declare(strict_types=1);
 
+date_default_timezone_set('Asia/Dhaka');
+
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
@@ -65,6 +67,7 @@ function getDB(): PDO
 
     try {
         $pdo = new PDO($dsn, DB_USER, DB_PASS, $options);
+        $pdo->exec("SET time_zone = '+06:00'");
     } catch (PDOException $e) {
         http_response_code(500);
         die(
